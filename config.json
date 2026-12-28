@@ -1,0 +1,6 @@
+{
+  "port": 9333,
+  "marvisExe": "",
+  "onlineFallback": true,
+  "translateChat": true
+}
